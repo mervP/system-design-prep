@@ -3,6 +3,10 @@ site_description: System design practice notes, written as a senior architect wo
 site_url: https://mervp.github.io/system-design-prep/
 repo_url: https://github.com/mervP/system-design-prep
 
+# Notes for the author, built but deliberately left out of the navigation.
+not_in_nav: |
+  assets/diagrams/README.md
+
 theme:
   name: material
   features:

@@ -5,8 +5,7 @@ status: draft        # draft | self-reviewed | mock-tested | interview-ready
 confidence: 1        # 1-5, honest self-rating
 time_spent_mins: 0
 target_rounds: []    # e.g. [google-em-design, amazon-sdm-design]
-tags:
-  - system-design
+tags: []             # scripts/new-design.sh sets this to [system-design]
 ---
 
 # {{TITLE}}

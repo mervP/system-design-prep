@@ -22,9 +22,11 @@ fi
 today=$(date +%Y-%m-%d)
 esc_title=$(printf '%s' "$title" | sed -e 's/[\/&\\]/\\&/g')
 
-# Fill in the title and date, and point playbook links at their real location.
+# Fill in the title, date and tags, and point playbook links at their real location.
+# (The template itself is untagged so it stays off the Tags page.)
 sed -e "s/{{TITLE}}/$esc_title/g" \
     -e "s/{{DATE}}/$today/g" \
+    -e 's/^tags: \[\].*$/tags: [system-design]/' \
     -e 's#](estimation-cheatsheet.md)#](../playbook/estimation-cheatsheet.md)#g' \
     -e 's#](architect-review-checklist.md)#](../playbook/architect-review-checklist.md)#g' \
     "$template" > "$target"
