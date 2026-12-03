@@ -1,0 +1,54 @@
+site_name: System Design Prep
+site_description: System design practice notes, written as a senior architect would review them.
+site_url: https://mervp.github.io/system-design-prep/
+repo_url: https://github.com/mervP/system-design-prep
+
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - navigation.indexes
+    - navigation.top
+    - search.highlight
+    - content.code.copy
+  palette:
+    - scheme: default
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - scheme: slate
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+
+plugins:
+  - search
+  - tags
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+
+nav:
+  - Home: index.md
+  - Designs:
+      - designs/index.md
+      - "Rate limiter": designs/rate-limiter.md
+  - Playbook:
+      - playbook/index.md
+      - Design template: playbook/design-template.md
+      - Architect review checklist: playbook/architect-review-checklist.md
+      - Estimation cheat sheet: playbook/estimation-cheatsheet.md
+  - Tags: tags.md
